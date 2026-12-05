@@ -9,7 +9,7 @@
 > #### Required Reading
 > * [The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)
 >
-> [Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button')
+> [Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button')
 
 ---
 
@@ -20,7 +20,7 @@
 ### What is usability and user experience design?
 
 ##### Summaries and Questions | Week 1  
-[May 9th Class One-minute Summaries](https://sso.canvaslms.com/courses/1924881/assignments/14377751)
+[May 9th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 ##### Presented Slides | Week 1  
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/embed?start=false&loop=false&delayms=3000" frameborder="0" width=780" height="585" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe></div>
@@ -30,7 +30,7 @@
 <div class="responsive-container"><iframe src="https://docs.google.com/viewer?url=https://qofr.files.wordpress.com/2016/11/q-of-r-presentation-11.pdf&embedded=true" style="width:780px; height:585px;" frameborder="0"></iframe></div>
 
 ##### Downloads | Week 1
-[Course Overview](https://sso.canvaslms.com/courses/1924881/files/folder/Downloads/Course%20Overview)  
+[Course Overview](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Overview)  
 
 ##### Recommended Reading | Week 1  
 <a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.nngroup.com/articles/usability-101-introduction-to-usability/">Usability 101: Introduction to Usability</a>
@@ -45,7 +45,7 @@
 ### What does a holistic user experience design process look like?
 
 #### Summaries and Questions | Week 2   
-[May 16th Class One-minute Summaries](https://sso.canvaslms.com/courses/1924881/assignments/14377743)
+[May 16th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 #### Presented Slides | Week 2   
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/embed?start=false&loop=false&delayms=3000" frameborder="0" width=780" height="585" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe></div>
@@ -54,10 +54,10 @@
 ![UX Design Process/Toolkit](images/ux-toolkit-8-no-numbers.png)
 
 #### Downloads | Week 2
-[Product Reaction Cards](https://sso.canvaslms.com/courses/1924881/files/folder/Downloads/Product%20Reaction%20Cards)  
+[Product Reaction Cards](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Product%20Reaction%20Cards)  
 
 #### Assignments | Week 2
-[Course Reflection Log](https://sso.canvaslms.com/courses/1413912/assignments/9519528)  
+[Course Reflection Log](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Reflection%20Log%20Assignment)  
 
 #### Quick Quiz | Week 2
 <iframe src="https://h5p.org/h5p/embed/214115" width="728" height="278" frameborder="0" allowfullscreen="allowfullscreen" allow="geolocation *; microphone *; camera *; midi *; encrypted-media *" title="User-Centered Design"></iframe><script src="https://h5p.org/sites/all/modules/h5p/library/js/h5p-resizer.js" charset="UTF-8"></script>
@@ -75,7 +75,7 @@
 ### How to make more strategic design decisions?
 
 #### Summaries and Questions | Week 3  
-[May 23rd Class One-minute Summaries](https://sso.canvaslms.com/courses/1924881/assignments/14377744)
+[May 23rd Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 #### Presented Slides | Week 3  
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/embed?start=false&loop=false&delayms=3000" frameborder="0" width=780" height="585" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe></div>
@@ -84,7 +84,7 @@
 <div class="video-container-4by3"><iframe width="780" height="585" src="https://www.youtube.com/embed/mSxpVRo3BLg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 #### Assignments | Week 3
-[Journey Map](https://sso.canvaslms.com/courses/1924881/assignments/14377756)  
+[Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment)  
 
 #### Required Reading | Week 3  
 <a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.aytech.ca/blog/user-journey-map/">What is a User Journey Map?</a>
@@ -98,7 +98,7 @@
 ### How to explore the problem space?
 
 #### Summaries and Questions | Week 4  
-[May 30th Class One-minute Summaries](https://sso.canvaslms.com/courses/1924881/assignments/14377745)
+[May 30th Class One-minute Summaries](https://canvas.sfu.ca/courses/3703/assignments)
 
 #### Presented Slides | Week 4    
 <div class="video-container-16by9"><iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/embed?start=false&loop=false&delayms=3000" frameborder="0" width=780" height="585" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe></div>
@@ -107,8 +107,8 @@
 <div class="video-container-4by3"><iframe width="780" height="585" src="https://www.youtube.com/embed/MwidSAlbEB8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 #### Downloads | Week 4  
-[4-UP BROWSERS + GRID](https://sso.canvaslms.com/courses/1924881/files/folder/Downloads/Sketching%20Templates/sneakpeekit-4-browsers)  
-[4-UP MOBILES + GRID](https://sso.canvaslms.com/courses/1924881/files/folder/Downloads/Sketching%20Templates/sneakpeekit-4-mobiles)  
+[4-UP BROWSERS + GRID](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Sketching%20Templates/sneakpeekit-4-browsers)  
+[4-UP MOBILES + GRID](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Sketching%20Templates/sneakpeekit-4-mobiles)  
 
 #### Required Reading | Week 4    
 <a class="embedly-card" data-card-theme="light" data-card-controls="0" data-card-align="left" href="https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/">The Skeptic’s Guide To Low-Fidelity Prototyping</a>
@@ -124,14 +124,14 @@
 
 ### :fas fa-calendar fa-pull-left: Week 2 (May 16 - 22)
 **What does a holistic user experience design process look like?**  
-:fas fa-keyboard fa-fw: [Course Reflection Log](https://sso.canvaslms.com/courses/1924881/assignments/14377752) <span class='badge'> Fri Aug 3rd 11:59pm PDT</span>  
+:fas fa-keyboard fa-fw: [Course Reflection Log](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Course%20Reflection%20Log%20Assignment) <span class='badge'> Fri Aug 3rd 11:59pm PDT</span>  
 :fas fa-desktop fa-fw: [The Process of UX Design](https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/pub?start=false&loop=false&delayms=3000)   
 :fas fa-book fa-fw: [The Evolution of UX Process Methodology](https://uxplanet.org/the-evolution-of-ux-process-methodology-47f52557178b)  
 
 ### :fas fa-calendar fa-pull-left: Week 3 (May 23 - 29)
 **How to make more strategic design decisions?**  
-:fas fa-keyboard fa-fw: [Journey Map](https://sso.canvaslms.com/courses/1924881/assignments/14377756) <span class='badge'> Tue Jun 12th 11:59pm PDT</span>  
-:fas fa-folder fa-fw: [Informed Consent Materials](https://sso.canvaslms.com/courses/1924881/files/folder/Downloads/Informed%20Consent)  
+:fas fa-keyboard fa-fw: [Journey Map](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Journey%20Map%20Assignment) <span class='badge'> Tue Jun 12th 11:59pm PDT</span>  
+:fas fa-folder fa-fw: [Informed Consent Materials](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Informed%20Consent)  
 :fas fa-desktop fa-fw: [Strategic UX Design](https://docs.google.com/presentation/d/e/2PACX-1vRnnRFelgw1ksq_p8Eryg3dnyLCRRLPf5fBgdwdv9p-tCIwcxqWvzDGrGbjxGHL7HqEJVpmV26ntk3a/pub?start=false&loop=false&delayms=3000)   
 :fas fa-book fa-fw: [What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
 
@@ -177,7 +177,7 @@
 ### UX Design Checklists  
 *   [A Checklist for Designing Mobile Input Fields](http://www.nngroup.com/articles/mobile-input-checklist/)  
 *   [Mobile UX Checklist (PDF, by Mobify)](http://downloads.mobify.com.s3.amazonaws.com/ebooks/25-Ways-to-Make-Your-Mobile-E-Commerce-Revenue-Skyrocket-Mobify.pdf)  
-*   [One-Page Touch Interaction Design Checklist (PDF)](https://canvas.sfu.ca/courses/38847/files/folder/Handouts/Touch%20Interaction%20Checklist)
+*   [One-Page Touch Interaction Design Checklist (PDF)](https://canvas.sfu.ca/courses/3703/files/folder/Handouts/Touch%20Interaction%20Checklist)
 *   [Usability checklist (Userium)](https://userium.com/)
 *   [UX Project Checklist](http://uxchecklist.github.io/)
 
@@ -218,11 +218,11 @@
 
 ## LMS Links
 
-[Calendar](https://canvas.sfu.ca/courses/44038/calendar)  
-[Assignments](https://canvas.sfu.ca/courses/44038/assignments )  
-[Quizzes](https://canvas.sfu.ca/courses/44038/quizzes)  
-[Class Discussions](https://canvas.sfu.ca/courses/44038/discussion_topics)  
-[Syllabus](https://canvas.sfu.ca/courses/44038/assignments/syllabus)  
+[Calendar](https://canvas.sfu.ca/courses/3703/calendar)  
+[Assignments](https://canvas.sfu.ca/courses/3703/assignments )  
+[Quizzes](https://canvas.sfu.ca/courses/3703/quizzes)  
+[Class Discussions](https://canvas.sfu.ca/courses/3703/discussion_topics)  
+[Syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus)  
 
 ---
 
